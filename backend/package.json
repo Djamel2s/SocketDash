@@ -1,0 +1,14 @@
+{
+  "name": "socket-dash-backend",
+  "version": "1.0.0",
+  "description": "Socket Dash game server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.3",
+    "ws": "^8.18.0"
+  }
+}
